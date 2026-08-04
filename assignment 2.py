@@ -2,7 +2,6 @@
 
 from datetime import datetime
 
-# ---------------- Decorator ----------------
 def report_header_footer(func):
     """Decorator to add header and footer to the report."""
     def wrapper(*args, **kwargs):
@@ -15,8 +14,6 @@ def report_header_footer(func):
         print("=" * 50)
     return wrapper
 
-
-# ---------------- Report Class ----------------
 class Report:
 
     # Class Variable
@@ -58,9 +55,6 @@ class Report:
     @classmethod
     def total_reports(cls):
         print(f"Total Reports Created: {cls.report_count}")
-
-
-# ---------------- Main Program ----------------
 
 # Create Report
 report = Report("Student Performance Report", "Umar Mulani")
